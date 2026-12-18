@@ -2,6 +2,8 @@
 
 De-esser and lip-smack remover with a steam iron as its interface: the wrinkles are your sibilance, the iron's sole is the threshold – whatever sticks out gets pressed flat. 12 factory presets from FEMALE VOX to MASTER DE-HARSH.
 
+<img src="docs/screenshot.png" alt="Iron S plugin window" width="720">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/iron-s/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 support or the Standalone x64 executable; Built with C++20 & JUCE · DSP unit test (dsp_test) in the repository.
 
 ## Download
